@@ -28,13 +28,15 @@ export default function Sidebar({ isOpen, activePage, onNavChange }) {
                   key={item.label}
                   onClick={() => onNavChange(item.label)}
                   className={[
-                    "flex items-center gap-2.5 py-1.75 cursor-pointer transition-colors select-none",
-                    "border-l-[3px]",
+                    "relative flex items-center gap-2.5 py-1.75 cursor-pointer transition-colors select-none",
                     isActive
-                      ? "ml-0 mr-2 rounded-r-md bg-primary-light text-primary border-primary pl-4 pr-3"
-                      : "mx-2 rounded-md text-gray-500 hover:bg-gray-50 border-transparent pl-3.25 pr-3",
+                      ? "ml-2 mr-2 rounded-md bg-primary-light text-primary pl-4 pr-3"
+                      : "mx-2 rounded-md text-gray-500 hover:bg-gray-50 pl-3.5 pr-3",
                   ].join(" ")}
                 >
+                  {isActive && (
+                    <span className="absolute left-0 top-1/2 -translate-y-1/2 w-0.5 h-4 rounded-r-full bg-black" />
+                  )}
                   <span className="flex-shrink-0">{item.icon}</span>
                   <span>{item.label}</span>
                 </div>

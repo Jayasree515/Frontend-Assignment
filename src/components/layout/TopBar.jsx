@@ -1,4 +1,5 @@
 import Icons from "../../icons/Icons";
+import logo from "../../assets/logo.png";
 
 export default function TopBar({ onMenuToggle }) {
   return (
@@ -14,9 +15,7 @@ export default function TopBar({ onMenuToggle }) {
       {/* Brand */}
       <div className="flex items-center gap-2.5 min-w-[200px]">
         {/* Logo mark */}
-        <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#5b6bff] to-[#6d28d9] flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
-          W
-        </div>
+        <img src={logo} alt="Logo" className="w-7 h-7 rounded-lg shrink-0" />
         <span className="font-semibold text-[15px] text-white">Worcspace</span>
         {/* Workspace pill */}
         <button className="flex items-center gap-1.5 bg-white/[0.12] hover:bg-white/[0.18] px-2.5 py-1 rounded-full text-xs text-indigo-100 cursor-pointer transition-colors border-0 outline-none">
